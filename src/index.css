@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", system-ui, -apple-system, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --color-navy-950: #040814;
+  --color-navy-900: #070D1E;
+  --color-navy-850: #0B132B;
+  --color-navy-800: #0E1838;
+  --color-navy-700: #1A2850;
+  --color-gold-500: #D4AF37;
+  --color-gold-400: #E6C265;
+  --color-gold-300: #F3D588;
+  --color-gold-600: #BA952A;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+  background-color: #070D1E;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-sans);
+  background-color: #070D1E;
+  color: #F8FAFC;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, .font-heading {
+  font-family: var(--font-display);
+}
+
+/* Subtle gold glow utility */
+.gold-glow {
+  box-shadow: 0 0 25px -5px rgba(212, 175, 55, 0.25);
+}
+
+.gold-border {
+  border-color: rgba(212, 175, 55, 0.28);
+}
